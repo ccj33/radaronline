@@ -135,3 +135,12 @@ Opcional:
 - observabilidade ainda esta em nivel basico de aplicacao
 - nao existe backend proprio intermediando todo o dominio
 - a prontidao de migracao para outro provider ainda depende de novas costuras na camada de servicos e auth
+
+## Como contribuir / Contributing
+
+- Guia de contribuição / Contribution guide: [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- Política de segurança / Security policy: [`SECURITY.md`](SECURITY.md)
+
+## Licença / License
+
+Este projeto é distribuído sob a licença [MIT](LICENSE). / This project is licensed under the [MIT License](LICENSE).
