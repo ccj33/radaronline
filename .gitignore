@@ -1,4 +1,4 @@
-﻿# Dependencies
+# Dependencies
 node_modules/
 
 # Build outputs
@@ -32,3 +32,9 @@ tsc-*.txt
 
 #Ignore vscode AI rules
 .github\instructions\codacy.instructions.md
+
+# Local tool outputs and logs (generated, not source)
+lint_output*.txt
+lint_dashboard.txt
+search_results.txt
+.local-logs/
