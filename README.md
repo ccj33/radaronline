@@ -1,6 +1,24 @@
-# RADAR 2.0
+# RADAR 2.0 (Radar NSDIGI)
 
-Aplicacao web React + TypeScript para gestao de planejamento regional, execucao de acoes, equipes, comunicados e requests operacionais.
+> **Open-source digital health platform for public health in Minas Gerais, Brazil (SUS).**
+> Live demo: [nsdigiradar.vercel.app](https://nsdigiradar.vercel.app)
+
+## About the Project (English)
+
+**RADAR 2.0** is an open-source React + TypeScript web application built to support **public health management in Minas Gerais, Brazil** (SUS / regional digital health initiatives). It provides public-health teams with a unified platform for:
+
+- **Regional planning & action tracking:** organizing objectives, activities, and regional execution across health teams.
+- **Team & operational coordination:** managing teams, operational requests, announcements, comments, and tags.
+- **Data visualization & mapping:** interactive dashboards and geographic views powered by Recharts and Leaflet.
+- **Cloud portability & enterprise readiness:** currently backed by Supabase (PostgreSQL, Auth, Edge Functions) with an ongoing migration to a dedicated backend (`apps/api`) and Azure infrastructure as code (`infra/bicep`).
+
+By keeping the codebase open source, RADAR aims to strengthen transparency, auditability, and collaborative innovation in public health tooling for Minas Gerais.
+
+---
+
+## Sobre o Projeto (Português)
+
+Aplicação web open source em React + TypeScript desenvolvida para apoiar a **saúde pública de Minas Gerais** (SUS / iniciativas regionais de saúde digital), voltada à gestão de planejamento regional, execução de ações, equipes, comunicados e solicitações operacionais.
 
 ## Stack atual
 
